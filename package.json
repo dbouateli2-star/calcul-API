@@ -1,0 +1,23 @@
+{
+  "name": "api-calculatrice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dbouateli2-star/calcul-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dbouateli2-star/calcul-API/issues"
+  },
+  "homepage": "https://github.com/dbouateli2-star/calcul-API#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
